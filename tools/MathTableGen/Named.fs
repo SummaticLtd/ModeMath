@@ -117,5 +117,5 @@ let repertoire =
         "ℕℝℤℚℂℍℙℓ"
         "⟨⟩⌊⌋⌈⌉⌀"
         // What a formula borrows from text: a price, a unit prefix, a dash between numbers.
-        "£µ–"
+        "£€¥łčµ–"
     ]
