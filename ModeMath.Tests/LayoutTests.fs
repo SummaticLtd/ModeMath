@@ -319,7 +319,7 @@ let private repertoire =
                 "theCharactersATextBorrowsFromAreOrdinary",
                 fun () ->
                     // A price, a unit prefix and a dash bind to their neighbours as any letter does.
-                    for character in "£µ–" do
+                    for character in "£€¥µ–" do
                         Assert.Equal(
                             (laid(c 'x')).Width + (laid(c character)).Width,
                             (laid(MA.String("x" + string character))).Width,
